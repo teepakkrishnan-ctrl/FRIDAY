@@ -1,0 +1,2 @@
+# FRIDAY
+A personal assistant
